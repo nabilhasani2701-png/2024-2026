@@ -1,0 +1,15 @@
+[project]
+name = "wearkananta"
+version = "2.0.0"
+description = "Aplikasi kas santri putra dan putri - Arkananta"
+requires-python = ">=3.10"
+dependencies = ["flet==0.28.3"]
+
+[tool.flet]
+product = "wearkananta"
+company = "Arkananta"
+copyright = "Copyright (C) 2026 Arkananta"
+org = "id.arkananta"
+
+[tool.flet.app]
+path = "src"

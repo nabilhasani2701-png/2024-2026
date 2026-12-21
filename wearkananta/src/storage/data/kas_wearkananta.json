@@ -1,0 +1,43 @@
+{
+ "santri": [
+  {
+   "id": "ef9564df59",
+   "nama": "Bunaya",
+   "gender": "putra",
+   "iuran": 20000
+  }
+ ],
+ "transaksi": [
+  {
+   "id": "f6d5a7d116",
+   "tanggal": "2026-12-21",
+   "gender": "putra",
+   "jenis": "masuk",
+   "jumlah": 20000,
+   "keterangan": "Iuran kas - Bunaya",
+   "kategori": "Iuran Kas",
+   "santri_id": "ef9564df59",
+   "santri_nama": "Bunaya"
+  }
+ ],
+ "setting": {
+  "target_putra": 0,
+  "target_putri": 0,
+  "iuran_putra": 0,
+  "iuran_putri": 0,
+  "batas_putra": 0,
+  "batas_putri": 0,
+  "awal_putra": 0,
+  "awal_putri": 0
+ },
+ "prefs": {
+  "mode": "terang",
+  "wallpaper": "krem",
+  "kartu_opasitas": 92,
+  "gelap_foto": 35,
+  "animasi": 1,
+  "lembaga": "",
+  "bendahara": "",
+  "pin": ""
+ }
+}
